@@ -1,0 +1,7 @@
+# Copy this file to application-local.properties (git-ignored) and fill in real values.
+# Environment variables with the same meaning also work and take precedence.
+app.jwt.secret=change-me-to-a-random-string-of-at-least-32-characters
+spring.datasource.password=
+app.bootstrap.owner-name=Shuvadeep
+app.bootstrap.owner-phone=9999999999
+app.bootstrap.owner-password=change-me
